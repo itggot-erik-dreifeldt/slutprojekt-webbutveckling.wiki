@@ -11,3 +11,17 @@ Jag har valt att ha en del med javascript som jag måste lära mig, min sida va 
 ## Vad ska jag göra nästa gång?
 
 Jag ska börja skriva min skiss i kod och försöka lära mig hur man har bilder som bakgrunder och använda javascript.
+
+# 2018-04-27
+
+## Vad har jag gjort idag/Vad gick bra?
+
+Jag fixade bilderna till min sida och började lära mig hur man använder bildbakgrund
+
+## Vad har gått mindre bra?
+
+Fick inte allt för mycket gjort idag och vet inte riktigt hur jag ska göra med stasis och sådant.
+
+## Vad ska du göra nästa gång?
+
+Ändra storleken på bilden så jag kan ha med den i sidan, lära mig om stasis och få gjort mer på sidan
