@@ -25,3 +25,17 @@ Fick inte allt för mycket gjort idag och vet inte riktigt hur jag ska göra med
 ## Vad ska du göra nästa gång?
 
 Ändra storleken på bilden så jag kan ha med den i sidan, lära mig om stasis och få gjort mer på sidan
+
+# 2018-05-04
+
+## Vad har jag gjort idag/Vad gick bra?
+
+Jag kom igång lite mer och fick gjort ett gridsystem, header och nästan en nav
+
+## Vad gick mindre bra?
+
+Jag gjorde ett vanligt misstag och glömde länka css dokumentet och försökte fixa massa skit innan jag kom på det och det tog mig väldigt lång tid...
+
+## Vad ska jag göra nästa gång?
+
+Jag ska fortsätta skriva kod
