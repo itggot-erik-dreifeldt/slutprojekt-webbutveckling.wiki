@@ -39,3 +39,17 @@ Jag gjorde ett vanligt misstag och glömde länka css dokumentet och försökte 
 ## Vad ska jag göra nästa gång?
 
 Jag ska fortsätta skriva kod
+
+# 2018-05-18
+
+## Vad har jag gjort idag/Vad gick bra?
+
+Jag har kommit igång och skrivit lite kod och och förbättrat min skiss så det ska vara lättare att förstå.
+
+## Vad gick mindre bra?
+
+Var inte speceillt produktiv...
+
+## Vad ska jag göra nästa gång?
+
+Skriva kod
